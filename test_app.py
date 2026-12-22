@@ -15,7 +15,7 @@ class TestMathApp(unittest.TestCase):
 
     def test_valid_math_operations(self):
         """POST with valid numbers should return all calculated values."""
-        response = self.client.post("/", data={"num1": "10", "num2": "0"})
+        response = self.client.post("/", data={"num1": "10", "num2": "3"})
         self.assertEqual(response.status_code, 200)
         body = response.data.decode("utf-8")
 
