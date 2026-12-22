@@ -50,5 +50,6 @@ python app.py
 ---
 
 Learned how to make github Workflow using yml file, how it works, what will happened if it fails during test and what is github runner.
+learned what happened if a file is broken in the CI pipeline and how to know the error
 
 ---
